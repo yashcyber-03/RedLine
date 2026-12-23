@@ -1,0 +1,10 @@
+.cfg{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(260px,1fr);border:1px solid #2a2a2a;background:#0b0b0b}
+.cfg-stage{display:flex;flex-direction:column;justify-content:center;padding:32px;min-width:0;background:radial-gradient(ellipse at 50% 40%,#3a3a3e,#151517 55%,#0b0b0b)}
+.cfg-stage svg{width:100%;height:auto}.cfg-stage p{text-align:center;text-transform:uppercase;letter-spacing:.2em;font-size:.75rem;margin-top:12px}
+.cfg-panel{padding:32px;border-left:1px solid #2a2a2a}.cfg fieldset{border:0;margin-bottom:28px}
+.cfg legend{font:800 1.6rem 'Saira Extra Condensed',Impact,sans-serif;text-transform:uppercase;margin-bottom:12px}
+.cfg-swatches{display:flex;gap:14px;margin-bottom:8px}.cfg-swatches button{width:44px;height:44px;border-radius:50%;border:1px solid #666;cursor:pointer}
+.cfg-swatches button[aria-pressed=true]{outline:2px solid #D71920;outline-offset:3px}
+.cfg-wheel{display:block;width:100%;text-align:left;padding:12px 14px;background:none;color:#F5F5F5;border:0;border-left:2px solid #333;cursor:pointer;font:inherit}
+.cfg-wheel span{display:block;color:#929292;font-size:.8rem}.cfg-wheel[aria-pressed=true]{border-color:#D71920;background:#161616}
+@media(max-width:850px){.cfg{grid-template-columns:1fr}.cfg-stage{padding:32px 8px}.cfg-panel{border-left:0;border-top:1px solid #2a2a2a;padding:24px}}

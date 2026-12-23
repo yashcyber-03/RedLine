@@ -1,0 +1,13 @@
+.catnav{margin:28px 0 16px}.filter{display:block;margin-bottom:48px}select{background:#111;color:#F5F5F5;border:1px solid #444;padding:10px;margin-left:10px}
+.category{margin-bottom:80px;scroll-margin-top:80px}.category h3{font-size:3rem}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:24px 0}
+.vcard h4{font:800 2rem/1.1 'Saira Extra Condensed',Impact,sans-serif;text-transform:uppercase}.vcard:hover .shot img{transform:scale(1.06)}
+.shot{aspect-ratio:3/2;overflow:hidden;background:#111;display:grid;place-items:center;color:#929292}.shot img{transition:transform .7s,opacity .6s;min-height:0;height:100%;animation:in .6s}
+.shot>img{grid-area:1/1}.credit{display:block;font-size:.65rem;color:#929292;margin:4px 0 10px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.modal{position:fixed;inset:0;z-index:28;background:#000d;overflow:auto;padding:5vh 4vw}.modal>div{max-width:860px;margin:auto;background:#111;padding:24px;position:relative}
+.close{position:absolute;right:12px;top:12px;z-index:1;background:#080808;color:#fff;border:0;padding:8px;cursor:pointer}
+.modal dl div{border-top:1px solid #333;padding:8px 0}.modal dd{text-align:right}
+@media(max-width:1000px){.cars{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.cars{grid-template-columns:1fr}}
+@media(max-width:1100px) and (min-width:851px){nav{gap:14px}}
+.credits{font-size:.7rem;color:#929292;margin-top:24px}.credits summary{cursor:pointer}.credits ul{list-style:none;margin-top:8px}
+.finder{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}.finder input{background:#111;color:#F5F5F5;border:1px solid #444;padding:10px 12px;flex:0 1 320px}.finder select{margin:0}

@@ -1,0 +1,5 @@
+.garage{margin-bottom:56px;border:1px solid #2a2a2a;padding:4px 20px 16px;scroll-margin-top:90px}.garage h3 svg{color:#D71920}
+.garage span{display:inline-flex;border:1px solid #444;margin:4px 8px 4px 0}.garage button{background:none;border:0;color:#F5F5F5;padding:8px 12px;cursor:pointer;font:inherit}
+.vcard .btn[aria-pressed=true]{border-color:#D71920;color:#D71920;background:none}.btn:disabled{opacity:.4;cursor:not-allowed}
+.tray{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:16;background:#111;border:1px solid #D71920;padding:10px 14px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;justify-content:flex-end;max-width:calc(100vw - 120px);font-size:.8rem}
+.versus{width:100%;border-collapse:collapse;table-layout:fixed;margin:16px 0}.versus th,.versus td{border-top:1px solid #333;padding:10px 6px;text-align:left;font-size:.85rem;overflow-wrap:anywhere}.versus .win{color:#D71920;font-weight:600}
